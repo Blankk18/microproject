@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Integrated Smart Agri Platform</title>
+  <style>
+    body {
+      font-family: Poppins, sans-serif;
+      margin: 0;
+      background: #f4faf4;
+      color: #1f2e1f;
+    }
+  header {
+            background: linear-gradient(135deg, #006400, #81c784 , #adc178);
+            color:#1f2e1f;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  }
+
+    header img {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    nav {
+      background: #b3d89c;
+      text-align: center;
+    }
+
+    nav a {
+      color: #140800;
+      padding: 20px 35px;
+      display: inline-block;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      background: #a6c48a;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+    }
+
+    .flip-card {
+      perspective: 800px;
+    }
+
+    .flip-card-inner {
+      width: 100%;
+      height: 260px;
+      position: relative;
+      transition: 0.6s;
+      transform-style: preserve-3d;
+    }
+
+    .flip-card:hover .flip-card-inner {
+      transform: rotateY(180deg);
+    }
+
+    .flip-card-front,
+    .flip-card-back {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .flip-card-front img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .flip-card-back {
+      background: #3d7a4d;
+      color: white;
+      transform: rotateY(180deg);
+      padding: 20px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 20px;
+      padding: 25px;
+      background: linear-gradient(135deg, #006400, #81c784 , #adc178);
+      color: #1f2e1f;
+      margin-top: 50px;
+    }
+
+    .back-btn {
+      display: block;
+      width: 220px;
+      margin: 40px auto;
+      padding: 14px;
+      text-align: center;
+      background: #00796b;
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    .back-btn:hover {
+      background: #004d40;
+      transform: scale(1.05);
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <img src="logo.png" alt="Logo">
+    <h1>किसानconnect</h1>
+    <h1>Integrated Smart Agriculture Platform</h1>
+    <h1>MARKETPLACE</h1>
+  </header>
+  <nav>
+    <a href="#CATEGORIES">CATEGORIES</a>
+    <a href="#FRESH_PICKS">FRESH PICKS</a>
+    <a href="#BEST_SELLERS">BEST SELLERS</a>
+  </nav>
+  <section id="CATEGORIES">
+    <h1>CATEGORIES</h1>
+    <div class="card-grid">
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front"><img src="veg.jpg" alt="Vegetables"></div>
+          <div class="flip-card-back">
+            <h3>VEGETABLES</h3>
+            <p>Directly from farmers</p>
+          </div>
+        </div>
+      </div>
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front"><img src="fruits.jpg" alt="Fruits"></div>
+          <div class="flip-card-back">
+            <h3>FRUITS</h3>
+            <p>Fresh & organic</p>
+          </div>
+        </div>
+      </div>
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front"><img src="grains.webp" alt="Grains"></div>
+          <div class="flip-card-back">
+            <h3>GRAINS</h3>
+            <p>Farm-fresh grains</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="FRESH_PICKS">
+    <h2>FRESH PICKS</h2>
+    <div class="card-grid">
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front"><img src="brinjal.webp" alt="Brinjal"></div>
+          <div class="flip-card-back">
+            <h3>BRINJAL</h3>
+            <p>₹89 PER KG</p>
+          </div>
+        </div>
+      </div>
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front"><img src="apple.jfif" alt="Apple"></div>
+          <div class="flip-card-back">
+            <h3>APPLE</h3>
+            <p>₹156 PER KG</p>
+          </div>
+        </div>
+      </div>
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front"><img src="OATS.webp" alt="Oats"></div>
+          <div class="flip-card-back">
+            <h3>OATS</h3>
+            <p>₹250 PER KG</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="BEST_SELLERS">
+    <h2>BEST SELLERS (WINTER SPECIAL ❄️)</h2>
+    <div class="card-grid">
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front"><img src="ORANGE.jpg" alt="Orange"></div>
+          <div class="flip-card-back">
+            <h3>ORANGE</h3>
+            <p>Rich in Vitamin C</p>
+          </div>
+        </div>
+      </div>
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front"><img src="CAULIFLOWER.jpg" alt="Cauliflower"></div>
+          <div class="flip-card-back">
+            <h3>CAULIFLOWER</h3>
+            <p>Organic & fresh</p>
+          </div>
+        </div>
+      </div>
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front"><img src="BAJRA.jpg" alt="Pearl Millet"></div>
+          <div class="flip-card-back">
+            <h3>PEARL MILLET</h3>
+            <p>Nutritious grains</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <a href="farmer (1).html" class="back-btn">⬅ Back to Home</a>
+  <footer> © 2025 किसानconnect Smart Agriculture Platform</footer>
+</body>
+
+</html>

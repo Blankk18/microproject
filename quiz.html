@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Simple Produce Quiz</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f4faf4; margin: 0; }
+  header {
+            background: linear-gradient(135deg, #006400, #81c784 , #adc178);
+            color:#1f2e1f;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+  nav { text-align: center; background: #bde4b8; padding: 10px; }
+  nav a { margin: 0 15px; text-decoration: none; color: #1f2e1f; font-weight: bold; }
+  .quiz-box { background: #e8f6e9; padding: 15px; margin: 20px auto; width: 90%; max-width: 600px; border-radius: 10px; }
+  .option { background: #dff6e3; padding: 10px; margin: 8px 0; border-radius: 8px; cursor: pointer; }
+  .correct { color: green; }
+  .wrong { color: red; }
+  .back-btn {
+            display: block;
+            width: 220px;
+            margin: 40px auto;
+            padding: 14px;
+            text-align: center;
+            background: #00796b;
+            color: white;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #004d40;
+            transform: scale(1.05);
+        }
+          footer{
+            text-align:center;
+            font-size: 20px;
+            padding:25px;
+            background: linear-gradient(135deg, #006400, #81c784 , #adc178);margin-top:50px;
+            color: #1f2e1f;
+        }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>किसानconnect - Simple Quiz</h1>
+</header>
+
+<nav>
+  <a href="farmer (1).html">Home</a>
+  <a href="marketplace.html">Marketplace</a>
+  <a href="aboutt.html">About</a>
+  <a href="contactt.html">Contact</a>
+</nav>
+
+<div class="quiz-box">
+  <h3>1. Which fruit has the most Vitamin C?</h3>
+  <div class="option" onclick="checkAnswer(this, false, 1)">Orange</div>
+  <div class="option" onclick="checkAnswer(this, false, 1)">Kiwi</div>
+  <div class="option" onclick="checkAnswer(this, true, 1)">Guava</div>
+   <div class="option" onclick="checkAnswer(this, true, 1)">Banana</div>
+  <p id="result1"></p>
+</div>
+
+<div class="quiz-box">
+  <h3>2. Which produce is harvested in summer?</h3>
+  <div class="option" onclick="checkAnswer(this, true, 2)">Watermelon</div>
+  <div class="option" onclick="checkAnswer(this, false, 2)">Cauliflower</div>
+  <div class="option" onclick="checkAnswer(this, false, 2)">Pomegranate</div>
+  <div class="option" onclick="checkAnswer(this, false, 2)">Broccoli</div>
+  <p id="result2"></p>
+</div>
+
+<div class="quiz-box">
+  <h3>3. Which is a cereal grain?</h3>
+  <div class="option" onclick="checkAnswer(this, true, 3)">Wheat</div>
+  <div class="option" onclick="checkAnswer(this, false, 3)">Potato</div>
+  <div class="option" onclick="checkAnswer(this, false, 3)">Soybean</div>
+  <div class="option" onclick="checkAnswer(this, false, 3)">Lettuce</div>
+  <p id="result3"></p>
+</div>
+
+<div class="quiz-box">
+  <h3>4. Which leafy vegetable is rich in iron?</h3>
+  <div class="option" onclick="checkAnswer(this, true, 4)">Spinach</div>
+  <div class="option" onclick="checkAnswer(this, false, 4)">Cucumber</div>
+  <div class="option" onclick="checkAnswer(this, false, 4)">Pumpkin</div>
+  <div class="option" onclick="checkAnswer(this, false, 4)">Lettuce</div>
+  <p id="result4"></p>
+</div>
+
+<script>
+function checkAnswer(element, correct, number) {
+  let result = document.getElementById('result' + number);
+  result.textContent = correct ? '✔ Correct!' : '✖ Wrong!';
+  result.className = correct ? 'correct' : 'wrong';
+}
+</script>
+<a href="farmer (1).html" class="back-btn">⬅ Back to Home</a>
+<footer> © 2025 किसानconnect Smart Agriculture Platform</footer>
+</body>
+</html>
